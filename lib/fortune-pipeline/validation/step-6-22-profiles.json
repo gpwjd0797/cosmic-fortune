@@ -1,0 +1,27 @@
+{
+  "schemaVersion": 1,
+  "purpose": "Synthetic internal regression profiles only; no reference chart answers are asserted.",
+  "default": {
+    "product": "total",
+    "nickname": null,
+    "gender": "female",
+    "calendarType": "solar",
+    "isLeapMonth": false,
+    "birthCountry": "대한민국",
+    "timezone": "Asia/Seoul",
+    "consentToSave": false,
+    "consentTimestamp": null
+  },
+  "profiles": [
+    { "id": "virtual-seoul-standard", "description": "일반 양력, 서울 대표점", "birthDate": "2000-08-16", "birthTime": { "hour24": 11, "minute": 30 }, "isBirthTimeUnknown": false, "birthCity": "서울특별시", "latitude": 37.551944, "longitude": 126.99183 },
+    { "id": "virtual-seoul-before-midnight", "description": "자정/자시 경계 직전", "birthDate": "2000-08-15", "birthTime": { "hour24": 23, "minute": 59 }, "isBirthTimeUnknown": false, "birthCity": "서울특별시", "latitude": 37.551944, "longitude": 126.99183 },
+    { "id": "virtual-seoul-after-midnight", "description": "자정 직후", "birthDate": "2000-08-16", "birthTime": { "hour24": 0, "minute": 1 }, "isBirthTimeUnknown": false, "birthCity": "서울특별시", "latitude": 37.551944, "longitude": 126.99183 },
+    { "id": "virtual-ipchun-before", "description": "입춘 날짜의 경계 전 가상 시각", "birthDate": "2025-02-03", "birthTime": { "hour24": 23, "minute": 58 }, "isBirthTimeUnknown": false, "birthCity": "서울특별시", "latitude": 37.551944, "longitude": 126.99183 },
+    { "id": "virtual-ipchun-after", "description": "입춘 다음 날의 가상 시각", "birthDate": "2025-02-04", "birthTime": { "hour24": 0, "minute": 2 }, "isBirthTimeUnknown": false, "birthCity": "서울특별시", "latitude": 37.551944, "longitude": 126.99183 },
+    { "id": "virtual-jie-boundary", "description": "경칩 날짜의 절입 경계 회귀 입력; fixture의 실제 절입 분을 사용", "birthDate": "2025-03-05", "birthTime": { "hour24": 17, "minute": 0 }, "isBirthTimeUnknown": false, "birthCity": "서울특별시", "latitude": 37.551944, "longitude": 126.99183 },
+    { "id": "virtual-lunar-leap-month", "description": "한국 음력 윤6월 1일 가상 출생정보", "birthDate": "2025-06-01", "calendarType": "lunar", "isLeapMonth": true, "birthTime": { "hour24": 12, "minute": 0 }, "isBirthTimeUnknown": false, "birthCity": "서울특별시", "latitude": 37.551944, "longitude": 126.99183 },
+    { "id": "virtual-jeju-standard", "description": "같은 순간, 제주 대표점", "birthDate": "2000-08-16", "birthTime": { "hour24": 11, "minute": 30 }, "isBirthTimeUnknown": false, "birthCity": "제주특별자치도", "latitude": 33.386915, "longitude": 126.553871 },
+    { "id": "virtual-seoul-same-day-other-time", "description": "동일 날짜에서 시각만 변경", "birthDate": "2000-08-16", "birthTime": { "hour24": 13, "minute": 30 }, "isBirthTimeUnknown": false, "birthCity": "서울특별시", "latitude": 37.551944, "longitude": 126.99183 },
+    { "id": "virtual-seoul-time-unknown", "description": "출생시간 미상", "birthDate": "2000-08-16", "birthTime": null, "isBirthTimeUnknown": true, "birthCity": "서울특별시", "latitude": 37.551944, "longitude": 126.99183 }
+  ]
+}

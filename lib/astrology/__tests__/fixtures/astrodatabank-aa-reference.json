@@ -1,0 +1,68 @@
+{
+  "retrievedOn": "2026-12-01",
+  "source": "https://www.astro.com/astro-databank/",
+  "sourceMethod": "Astro-Databank natal chart values; Rodden AA with birth certificate/record noted on each profile",
+  "scope": "Tropical Sun and Moon zodiac sign only; no claim about ascendant, houses, or exact longitude equivalence",
+  "records": [
+    {
+      "id": "jojo-1990",
+      "profileUrl": "https://www.astro.com/adbvip/adbvip_12_20.htm?lang=e&nho2=8&pa=nmo",
+      "name": "JoJo",
+      "birthDate": "1990-12-20",
+      "localTime": "10:41",
+      "timezone": "America/New_York",
+      "city": "Brattleboro, Vermont",
+      "timezoneEvidence": "EST, UTC-05:00, standard time",
+      "roddenRating": "AA",
+      "reference": { "sun": "sagittarius", "sunDegreesInSign": 28.5, "moon": "aquarius", "moonDegreesInSign": 6.3833333333 }
+    },
+    {
+      "id": "sean-penn-1960",
+      "profileUrl": "https://www.astro.com/adbvip/adbvip_08_17.htm?nho2=126&nhor=1",
+      "name": "Sean Penn",
+      "birthDate": "1960-08-17",
+      "localTime": "15:17",
+      "timezone": "America/Los_Angeles",
+      "city": "Burbank, California",
+      "timezoneEvidence": "PDT, UTC-07:00, daylight saving time",
+      "roddenRating": "AA",
+      "reference": { "sun": "leo", "sunDegreesInSign": 24.9666666667, "moon": "cancer", "moonDegreesInSign": 5.7166666667 }
+    },
+    {
+      "id": "constantijn-1969",
+      "profileUrl": "https://www.astro.com/astro-databank/Constantijn%2C_Prince_of_the_Netherlands",
+      "name": "Prince Constantijn",
+      "birthDate": "1969-10-11",
+      "localTime": "08:20",
+      "timezone": "Europe/Amsterdam",
+      "city": "Utrecht, Netherlands",
+      "timezoneEvidence": "MET, UTC+01:00, standard time",
+      "roddenRating": "AA",
+      "reference": { "sun": "libra", "sunDegreesInSign": 17.8, "moon": "libra", "moonDegreesInSign": 16.6166666667 }
+    },
+    {
+      "id": "lindsey-vonn-1984",
+      "profileUrl": "https://www.astro.com/adbvip/adbvip_10_18.htm?nhor=33688516btyp%3Dvipnho2%3D2btyp%3Datxlang%3Di&pa=nmo",
+      "name": "Lindsey Vonn",
+      "birthDate": "1984-10-18",
+      "localTime": "03:26",
+      "timezone": "America/Chicago",
+      "city": "Saint Paul, Minnesota",
+      "timezoneEvidence": "CDT, UTC-05:00, daylight saving time",
+      "roddenRating": "AA",
+      "reference": { "sun": "libra", "sunDegreesInSign": 25.1333333333, "moon": "leo", "moonDegreesInSign": 1.0 }
+    },
+    {
+      "id": "barbara-smith-1946",
+      "profileUrl": "https://www.astro.com/adbvip/adbvip_11_16.htm?nhor=196",
+      "name": "Barbara Smith",
+      "birthDate": "1946-11-16",
+      "localTime": "02:13",
+      "timezone": "America/New_York",
+      "city": "Cleveland, Ohio",
+      "timezoneEvidence": "EST, UTC-05:00, standard time",
+      "roddenRating": "AA",
+      "reference": { "sun": "scorpio", "sunDegreesInSign": 23.3333333333, "moon": "leo", "moonDegreesInSign": 27.8333333333 }
+    }
+  ]
+}

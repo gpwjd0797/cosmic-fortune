@@ -1,0 +1,762 @@
+{
+  "schemaVersion": 1,
+  "retrievedOn": "2026-12-01",
+  "timezone": "Asia/Seoul",
+  "statusLegend": {
+    "SOURCE_VERIFIED": "Value transcribed from an official KASI annual calendar/almanac.",
+    "UNVERIFIED": "No official value has been captured for this field; null is intentional.",
+    "RULE_CASE_ONLY": "A designed input case; it is not a calculated Four Pillars answer."
+  },
+  "scope": "Static KASI reference data for Saju engine validation. Calculation functions live outside this fixture.",
+  "solarTermSources": [
+    {
+      "year": 2024,
+      "url": "https://astro.kasi.re.kr/file/astro_almanac_pdf/20231023135218580.pdf#page=8",
+      "type": "KASI 2024 almanac PDF, 24 terms table"
+    },
+    {
+      "year": 2025,
+      "url": "https://astro.kasi.re.kr/kor/life/post/calendarData?search_year=2025",
+      "type": "KASI annual calendar data, 24 terms table"
+    },
+    {
+      "year": 2026,
+      "url": "https://astro.kasi.re.kr/file/astro_almanac_pdf/20260325110341610.pdf#page=8",
+      "type": "KASI 2026 almanac PDF, 24 terms table"
+    }
+  ],
+  "jieNames": [
+    "입춘",
+    "경칩",
+    "청명",
+    "입하",
+    "망종",
+    "소서",
+    "입추",
+    "백로",
+    "한로",
+    "입동",
+    "대설",
+    "소한"
+  ],
+  "jieEvents": [
+    {
+      "year": 2024,
+      "name": "입춘",
+      "atKst": "2024-02-04T17:27:00+09:00",
+      "solarDate": "2024-02-04",
+      "sourceStatus": "SOURCE_VERIFIED",
+      "lunarDate": null,
+      "isLeapMonth": null,
+      "lunarStatus": "UNVERIFIED",
+      "expectedPillar": null,
+      "pillarStatus": "RULE_CASE_ONLY",
+      "boundaryProbesMinutes": [
+        -1,
+        0,
+        1
+      ]
+    },
+    {
+      "year": 2024,
+      "name": "경칩",
+      "atKst": "2024-03-05T11:23:00+09:00",
+      "solarDate": "2024-03-05",
+      "sourceStatus": "SOURCE_VERIFIED",
+      "lunarDate": null,
+      "isLeapMonth": null,
+      "lunarStatus": "UNVERIFIED",
+      "expectedPillar": null,
+      "pillarStatus": "RULE_CASE_ONLY",
+      "boundaryProbesMinutes": [
+        -1,
+        0,
+        1
+      ]
+    },
+    {
+      "year": 2024,
+      "name": "청명",
+      "atKst": "2024-04-04T16:02:00+09:00",
+      "solarDate": "2024-04-04",
+      "sourceStatus": "SOURCE_VERIFIED",
+      "lunarDate": null,
+      "isLeapMonth": null,
+      "lunarStatus": "UNVERIFIED",
+      "expectedPillar": null,
+      "pillarStatus": "RULE_CASE_ONLY",
+      "boundaryProbesMinutes": [
+        -1,
+        0,
+        1
+      ]
+    },
+    {
+      "year": 2024,
+      "name": "입하",
+      "atKst": "2024-05-05T09:10:00+09:00",
+      "solarDate": "2024-05-05",
+      "sourceStatus": "SOURCE_VERIFIED",
+      "lunarDate": null,
+      "isLeapMonth": null,
+      "lunarStatus": "UNVERIFIED",
+      "expectedPillar": null,
+      "pillarStatus": "RULE_CASE_ONLY",
+      "boundaryProbesMinutes": [
+        -1,
+        0,
+        1
+      ]
+    },
+    {
+      "year": 2024,
+      "name": "망종",
+      "atKst": "2024-06-05T13:10:00+09:00",
+      "solarDate": "2024-06-05",
+      "sourceStatus": "SOURCE_VERIFIED",
+      "lunarDate": null,
+      "isLeapMonth": null,
+      "lunarStatus": "UNVERIFIED",
+      "expectedPillar": null,
+      "pillarStatus": "RULE_CASE_ONLY",
+      "boundaryProbesMinutes": [
+        -1,
+        0,
+        1
+      ]
+    },
+    {
+      "year": 2024,
+      "name": "소서",
+      "atKst": "2024-07-06T23:20:00+09:00",
+      "solarDate": "2024-07-06",
+      "sourceStatus": "SOURCE_VERIFIED",
+      "lunarDate": null,
+      "isLeapMonth": null,
+      "lunarStatus": "UNVERIFIED",
+      "expectedPillar": null,
+      "pillarStatus": "RULE_CASE_ONLY",
+      "boundaryProbesMinutes": [
+        -1,
+        0,
+        1
+      ]
+    },
+    {
+      "year": 2024,
+      "name": "입추",
+      "atKst": "2024-08-07T09:09:00+09:00",
+      "solarDate": "2024-08-07",
+      "sourceStatus": "SOURCE_VERIFIED",
+      "lunarDate": null,
+      "isLeapMonth": null,
+      "lunarStatus": "UNVERIFIED",
+      "expectedPillar": null,
+      "pillarStatus": "RULE_CASE_ONLY",
+      "boundaryProbesMinutes": [
+        -1,
+        0,
+        1
+      ]
+    },
+    {
+      "year": 2024,
+      "name": "백로",
+      "atKst": "2024-09-07T12:11:00+09:00",
+      "solarDate": "2024-09-07",
+      "sourceStatus": "SOURCE_VERIFIED",
+      "lunarDate": null,
+      "isLeapMonth": null,
+      "lunarStatus": "UNVERIFIED",
+      "expectedPillar": null,
+      "pillarStatus": "RULE_CASE_ONLY",
+      "boundaryProbesMinutes": [
+        -1,
+        0,
+        1
+      ]
+    },
+    {
+      "year": 2024,
+      "name": "한로",
+      "atKst": "2024-10-08T04:00:00+09:00",
+      "solarDate": "2024-10-08",
+      "sourceStatus": "SOURCE_VERIFIED",
+      "lunarDate": null,
+      "isLeapMonth": null,
+      "lunarStatus": "UNVERIFIED",
+      "expectedPillar": null,
+      "pillarStatus": "RULE_CASE_ONLY",
+      "boundaryProbesMinutes": [
+        -1,
+        0,
+        1
+      ]
+    },
+    {
+      "year": 2024,
+      "name": "입동",
+      "atKst": "2024-11-07T07:20:00+09:00",
+      "solarDate": "2024-11-07",
+      "sourceStatus": "SOURCE_VERIFIED",
+      "lunarDate": null,
+      "isLeapMonth": null,
+      "lunarStatus": "UNVERIFIED",
+      "expectedPillar": null,
+      "pillarStatus": "RULE_CASE_ONLY",
+      "boundaryProbesMinutes": [
+        -1,
+        0,
+        1
+      ]
+    },
+    {
+      "year": 2024,
+      "name": "대설",
+      "atKst": "2024-12-07T00:17:00+09:00",
+      "solarDate": "2024-12-07",
+      "sourceStatus": "SOURCE_VERIFIED",
+      "lunarDate": null,
+      "isLeapMonth": null,
+      "lunarStatus": "UNVERIFIED",
+      "expectedPillar": null,
+      "pillarStatus": "RULE_CASE_ONLY",
+      "boundaryProbesMinutes": [
+        -1,
+        0,
+        1
+      ]
+    },
+    {
+      "year": 2024,
+      "name": "소한",
+      "atKst": "2024-01-06T05:49:00+09:00",
+      "solarDate": "2024-01-06",
+      "sourceStatus": "SOURCE_VERIFIED",
+      "lunarDate": null,
+      "isLeapMonth": null,
+      "lunarStatus": "UNVERIFIED",
+      "expectedPillar": null,
+      "pillarStatus": "RULE_CASE_ONLY",
+      "boundaryProbesMinutes": [
+        -1,
+        0,
+        1
+      ]
+    },
+    {
+      "year": 2025,
+      "name": "입춘",
+      "atKst": "2025-02-03T23:10:00+09:00",
+      "solarDate": "2025-02-03",
+      "sourceStatus": "SOURCE_VERIFIED",
+      "lunarDate": null,
+      "isLeapMonth": null,
+      "lunarStatus": "UNVERIFIED",
+      "expectedPillar": null,
+      "pillarStatus": "RULE_CASE_ONLY",
+      "boundaryProbesMinutes": [
+        -1,
+        0,
+        1
+      ]
+    },
+    {
+      "year": 2025,
+      "name": "경칩",
+      "atKst": "2025-03-05T17:07:00+09:00",
+      "solarDate": "2025-03-05",
+      "sourceStatus": "SOURCE_VERIFIED",
+      "lunarDate": null,
+      "isLeapMonth": null,
+      "lunarStatus": "UNVERIFIED",
+      "expectedPillar": null,
+      "pillarStatus": "RULE_CASE_ONLY",
+      "boundaryProbesMinutes": [
+        -1,
+        0,
+        1
+      ]
+    },
+    {
+      "year": 2025,
+      "name": "청명",
+      "atKst": "2025-04-04T21:49:00+09:00",
+      "solarDate": "2025-04-04",
+      "sourceStatus": "SOURCE_VERIFIED",
+      "lunarDate": null,
+      "isLeapMonth": null,
+      "lunarStatus": "UNVERIFIED",
+      "expectedPillar": null,
+      "pillarStatus": "RULE_CASE_ONLY",
+      "boundaryProbesMinutes": [
+        -1,
+        0,
+        1
+      ]
+    },
+    {
+      "year": 2025,
+      "name": "입하",
+      "atKst": "2025-05-05T14:57:00+09:00",
+      "solarDate": "2025-05-05",
+      "sourceStatus": "SOURCE_VERIFIED",
+      "lunarDate": null,
+      "isLeapMonth": null,
+      "lunarStatus": "UNVERIFIED",
+      "expectedPillar": null,
+      "pillarStatus": "RULE_CASE_ONLY",
+      "boundaryProbesMinutes": [
+        -1,
+        0,
+        1
+      ]
+    },
+    {
+      "year": 2025,
+      "name": "망종",
+      "atKst": "2025-06-05T18:57:00+09:00",
+      "solarDate": "2025-06-05",
+      "sourceStatus": "SOURCE_VERIFIED",
+      "lunarDate": null,
+      "isLeapMonth": null,
+      "lunarStatus": "UNVERIFIED",
+      "expectedPillar": null,
+      "pillarStatus": "RULE_CASE_ONLY",
+      "boundaryProbesMinutes": [
+        -1,
+        0,
+        1
+      ]
+    },
+    {
+      "year": 2025,
+      "name": "소서",
+      "atKst": "2025-07-07T05:05:00+09:00",
+      "solarDate": "2025-07-07",
+      "sourceStatus": "SOURCE_VERIFIED",
+      "lunarDate": null,
+      "isLeapMonth": null,
+      "lunarStatus": "UNVERIFIED",
+      "expectedPillar": null,
+      "pillarStatus": "RULE_CASE_ONLY",
+      "boundaryProbesMinutes": [
+        -1,
+        0,
+        1
+      ]
+    },
+    {
+      "year": 2025,
+      "name": "입추",
+      "atKst": "2025-08-07T14:52:00+09:00",
+      "solarDate": "2025-08-07",
+      "sourceStatus": "SOURCE_VERIFIED",
+      "lunarDate": null,
+      "isLeapMonth": null,
+      "lunarStatus": "UNVERIFIED",
+      "expectedPillar": null,
+      "pillarStatus": "RULE_CASE_ONLY",
+      "boundaryProbesMinutes": [
+        -1,
+        0,
+        1
+      ]
+    },
+    {
+      "year": 2025,
+      "name": "백로",
+      "atKst": "2025-09-07T17:52:00+09:00",
+      "solarDate": "2025-09-07",
+      "sourceStatus": "SOURCE_VERIFIED",
+      "lunarDate": null,
+      "isLeapMonth": null,
+      "lunarStatus": "UNVERIFIED",
+      "expectedPillar": null,
+      "pillarStatus": "RULE_CASE_ONLY",
+      "boundaryProbesMinutes": [
+        -1,
+        0,
+        1
+      ]
+    },
+    {
+      "year": 2025,
+      "name": "한로",
+      "atKst": "2025-10-08T09:41:00+09:00",
+      "solarDate": "2025-10-08",
+      "sourceStatus": "SOURCE_VERIFIED",
+      "lunarDate": null,
+      "isLeapMonth": null,
+      "lunarStatus": "UNVERIFIED",
+      "expectedPillar": null,
+      "pillarStatus": "RULE_CASE_ONLY",
+      "boundaryProbesMinutes": [
+        -1,
+        0,
+        1
+      ]
+    },
+    {
+      "year": 2025,
+      "name": "입동",
+      "atKst": "2025-11-07T13:04:00+09:00",
+      "solarDate": "2025-11-07",
+      "sourceStatus": "SOURCE_VERIFIED",
+      "lunarDate": null,
+      "isLeapMonth": null,
+      "lunarStatus": "UNVERIFIED",
+      "expectedPillar": null,
+      "pillarStatus": "RULE_CASE_ONLY",
+      "boundaryProbesMinutes": [
+        -1,
+        0,
+        1
+      ]
+    },
+    {
+      "year": 2025,
+      "name": "대설",
+      "atKst": "2025-12-07T06:05:00+09:00",
+      "solarDate": "2025-12-07",
+      "sourceStatus": "SOURCE_VERIFIED",
+      "lunarDate": null,
+      "isLeapMonth": null,
+      "lunarStatus": "UNVERIFIED",
+      "expectedPillar": null,
+      "pillarStatus": "RULE_CASE_ONLY",
+      "boundaryProbesMinutes": [
+        -1,
+        0,
+        1
+      ]
+    },
+    {
+      "year": 2025,
+      "name": "소한",
+      "atKst": "2025-01-05T11:33:00+09:00",
+      "solarDate": "2025-01-05",
+      "sourceStatus": "SOURCE_VERIFIED",
+      "lunarDate": null,
+      "isLeapMonth": null,
+      "lunarStatus": "UNVERIFIED",
+      "expectedPillar": null,
+      "pillarStatus": "RULE_CASE_ONLY",
+      "boundaryProbesMinutes": [
+        -1,
+        0,
+        1
+      ]
+    },
+    {
+      "year": 2026,
+      "name": "입춘",
+      "atKst": "2026-02-04T05:02:00+09:00",
+      "solarDate": "2026-02-04",
+      "sourceStatus": "SOURCE_VERIFIED",
+      "lunarDate": null,
+      "isLeapMonth": null,
+      "lunarStatus": "UNVERIFIED",
+      "expectedPillar": null,
+      "pillarStatus": "RULE_CASE_ONLY",
+      "boundaryProbesMinutes": [
+        -1,
+        0,
+        1
+      ]
+    },
+    {
+      "year": 2026,
+      "name": "경칩",
+      "atKst": "2026-03-05T22:59:00+09:00",
+      "solarDate": "2026-03-05",
+      "sourceStatus": "SOURCE_VERIFIED",
+      "lunarDate": null,
+      "isLeapMonth": null,
+      "lunarStatus": "UNVERIFIED",
+      "expectedPillar": null,
+      "pillarStatus": "RULE_CASE_ONLY",
+      "boundaryProbesMinutes": [
+        -1,
+        0,
+        1
+      ]
+    },
+    {
+      "year": 2026,
+      "name": "청명",
+      "atKst": "2026-04-05T03:40:00+09:00",
+      "solarDate": "2026-04-05",
+      "sourceStatus": "SOURCE_VERIFIED",
+      "lunarDate": null,
+      "isLeapMonth": null,
+      "lunarStatus": "UNVERIFIED",
+      "expectedPillar": null,
+      "pillarStatus": "RULE_CASE_ONLY",
+      "boundaryProbesMinutes": [
+        -1,
+        0,
+        1
+      ]
+    },
+    {
+      "year": 2026,
+      "name": "입하",
+      "atKst": "2026-05-05T20:49:00+09:00",
+      "solarDate": "2026-05-05",
+      "sourceStatus": "SOURCE_VERIFIED",
+      "lunarDate": null,
+      "isLeapMonth": null,
+      "lunarStatus": "UNVERIFIED",
+      "expectedPillar": null,
+      "pillarStatus": "RULE_CASE_ONLY",
+      "boundaryProbesMinutes": [
+        -1,
+        0,
+        1
+      ]
+    },
+    {
+      "year": 2026,
+      "name": "망종",
+      "atKst": "2026-06-06T00:48:00+09:00",
+      "solarDate": "2026-06-06",
+      "sourceStatus": "SOURCE_VERIFIED",
+      "lunarDate": null,
+      "isLeapMonth": null,
+      "lunarStatus": "UNVERIFIED",
+      "expectedPillar": null,
+      "pillarStatus": "RULE_CASE_ONLY",
+      "boundaryProbesMinutes": [
+        -1,
+        0,
+        1
+      ]
+    },
+    {
+      "year": 2026,
+      "name": "소서",
+      "atKst": "2026-07-07T10:57:00+09:00",
+      "solarDate": "2026-07-07",
+      "sourceStatus": "SOURCE_VERIFIED",
+      "lunarDate": null,
+      "isLeapMonth": null,
+      "lunarStatus": "UNVERIFIED",
+      "expectedPillar": null,
+      "pillarStatus": "RULE_CASE_ONLY",
+      "boundaryProbesMinutes": [
+        -1,
+        0,
+        1
+      ]
+    },
+    {
+      "year": 2026,
+      "name": "입추",
+      "atKst": "2026-08-07T20:43:00+09:00",
+      "solarDate": "2026-08-07",
+      "sourceStatus": "SOURCE_VERIFIED",
+      "lunarDate": null,
+      "isLeapMonth": null,
+      "lunarStatus": "UNVERIFIED",
+      "expectedPillar": null,
+      "pillarStatus": "RULE_CASE_ONLY",
+      "boundaryProbesMinutes": [
+        -1,
+        0,
+        1
+      ]
+    },
+    {
+      "year": 2026,
+      "name": "백로",
+      "atKst": "2026-09-07T23:41:00+09:00",
+      "solarDate": "2026-09-07",
+      "sourceStatus": "SOURCE_VERIFIED",
+      "lunarDate": null,
+      "isLeapMonth": null,
+      "lunarStatus": "UNVERIFIED",
+      "expectedPillar": null,
+      "pillarStatus": "RULE_CASE_ONLY",
+      "boundaryProbesMinutes": [
+        -1,
+        0,
+        1
+      ]
+    },
+    {
+      "year": 2026,
+      "name": "한로",
+      "atKst": "2026-10-08T15:29:00+09:00",
+      "solarDate": "2026-10-08",
+      "sourceStatus": "SOURCE_VERIFIED",
+      "lunarDate": null,
+      "isLeapMonth": null,
+      "lunarStatus": "UNVERIFIED",
+      "expectedPillar": null,
+      "pillarStatus": "RULE_CASE_ONLY",
+      "boundaryProbesMinutes": [
+        -1,
+        0,
+        1
+      ]
+    },
+    {
+      "year": 2026,
+      "name": "입동",
+      "atKst": "2026-11-07T18:52:00+09:00",
+      "solarDate": "2026-11-07",
+      "sourceStatus": "SOURCE_VERIFIED",
+      "lunarDate": null,
+      "isLeapMonth": null,
+      "lunarStatus": "UNVERIFIED",
+      "expectedPillar": null,
+      "pillarStatus": "RULE_CASE_ONLY",
+      "boundaryProbesMinutes": [
+        -1,
+        0,
+        1
+      ]
+    },
+    {
+      "year": 2026,
+      "name": "대설",
+      "atKst": "2026-12-07T11:53:00+09:00",
+      "solarDate": "2026-12-07",
+      "sourceStatus": "SOURCE_VERIFIED",
+      "lunarDate": null,
+      "isLeapMonth": null,
+      "lunarStatus": "UNVERIFIED",
+      "expectedPillar": null,
+      "pillarStatus": "RULE_CASE_ONLY",
+      "boundaryProbesMinutes": [
+        -1,
+        0,
+        1
+      ]
+    },
+    {
+      "year": 2026,
+      "name": "소한",
+      "atKst": "2026-01-05T17:23:00+09:00",
+      "solarDate": "2026-01-05",
+      "sourceStatus": "SOURCE_VERIFIED",
+      "lunarDate": null,
+      "isLeapMonth": null,
+      "lunarStatus": "UNVERIFIED",
+      "expectedPillar": null,
+      "pillarStatus": "RULE_CASE_ONLY",
+      "boundaryProbesMinutes": [
+        -1,
+        0,
+        1
+      ]
+    }
+  ],
+  "liChunYearBoundaryCases": [
+    {
+      "year": 2024,
+      "before": "2024-02-04T17:26:00+09:00",
+      "at": "2024-02-04T17:27:00+09:00",
+      "after": "2024-02-04T17:28:00+09:00",
+      "expected": "before uses previous year pillar; at and after use new year pillar under selected convention",
+      "result": null,
+      "status": "RULE_CASE_ONLY"
+    },
+    {
+      "year": 2025,
+      "before": "2025-02-03T23:09:00+09:00",
+      "at": "2025-02-03T23:10:00+09:00",
+      "after": "2025-02-03T23:11:00+09:00",
+      "expected": "before uses previous year pillar; at and after use new year pillar under selected convention",
+      "result": null,
+      "status": "RULE_CASE_ONLY"
+    },
+    {
+      "year": 2026,
+      "before": "2026-02-04T05:01:00+09:00",
+      "at": "2026-02-04T05:02:00+09:00",
+      "after": "2026-02-04T05:03:00+09:00",
+      "expected": "before uses previous year pillar; at and after use new year pillar under selected convention",
+      "result": null,
+      "status": "RULE_CASE_ONLY"
+    }
+  ],
+  "lunarConversionCases": [
+    {
+      "input": {
+        "year": 2025,
+        "month": 6,
+        "day": 1,
+        "isLeapMonth": false
+      },
+      "expectedSolarDate": "2025-06-25",
+      "sourceUrl": "https://astro.kasi.re.kr/kor/life/post/calendarData?search_year=2025",
+      "sourceEvidence": "KASI lunar table: regular lunar 6/1 -> 2025-06-25",
+      "status": "SOURCE_VERIFIED"
+    },
+    {
+      "input": {
+        "year": 2025,
+        "month": 6,
+        "day": 1,
+        "isLeapMonth": true
+      },
+      "expectedSolarDate": "2025-07-25",
+      "sourceUrl": "https://astro.kasi.re.kr/kor/life/post/calendarData?search_year=2025",
+      "sourceEvidence": "KASI lunar table: leap lunar 6/1 -> 2025-07-25",
+      "status": "SOURCE_VERIFIED"
+    },
+    {
+      "input": {
+        "year": 2024,
+        "month": 1,
+        "day": 1,
+        "isLeapMonth": false
+      },
+      "expectedSolarDate": "2024-02-10",
+      "sourceUrl": "https://astro.kasi.re.kr/file/astro_almanac_pdf/20231023135218580.pdf#page=8",
+      "sourceEvidence": "KASI 2024 almanac lunar table: lunar 1/1 -> 2024-02-10",
+      "status": "SOURCE_VERIFIED"
+    }
+  ],
+  "dayBoundaryCases": {
+    "times": [
+      "22:59",
+      "23:00",
+      "23:59",
+      "00:00",
+      "00:01"
+    ],
+    "civilMidnight": [
+      0,
+      0,
+      0,
+      1,
+      1
+    ],
+    "ziHourAt23": [
+      0,
+      1,
+      1,
+      1,
+      1
+    ],
+    "meaning": "Each integer is the effective day offset relative to 22:59 on the same sequence of clock readings crossing midnight. This checks only the selected boundary convention; it is not a day-pillar answer.",
+    "status": "RULE_CASE_ONLY"
+  },
+  "sourceLimitations": [
+    "KASI term times are published to the minute. Boundary probes use one minute before, the published minute, and one minute after; this makes no claim of finer astronomical precision.",
+    "Lunar date and leap flags at each solar-term instant are not populated for all entries. They remain null/UNVERIFIED until transcribed from KASI day-level lunar tables.",
+    "The fixture does not contain a full independently verified Four Pillars chart. One day-pillar date is separately sourced from KASI; year/month/hour combinations remain unverified against an expert chart."
+  ],
+  "dayPillarReferenceCases": [
+    {
+      "solarDate": "2026-12-01",
+      "expectedGanzhi": "己酉",
+      "sourceUrl": "https://astro.kasi.re.kr/kor/life/pageView/5",
+      "sourceEvidence": "KASI 월별음양력 표의 2026-12-01 행은 일진 己酉로 게시",
+      "status": "SOURCE_VERIFIED"
+    }
+  ]
+}

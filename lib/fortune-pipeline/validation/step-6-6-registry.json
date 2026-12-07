@@ -1,0 +1,89 @@
+{
+  "schemaVersion": 1,
+  "step": "6.6",
+  "retrievedOn": "2026-12-01",
+  "definitions": {
+    "A": "원자료 또는 원자료 기반 기관 기록. 해당 기관이 공개한 범위에서만 인정",
+    "B": "입력·산출 결과·규칙이 공개된 별도 계산 구현. 입력 출처나 규칙 동등성에 제한이 있으면 실제 비교에서 제외",
+    "C": "입력 출처, 계산 규칙, 구현 계보 중 하나 이상 불명확; 정답 자동 대조 금지",
+    "PASS": "적용 규칙과 비교 범위가 맞는 공개 기준값에 대해 허용 정밀도 안에서 일치",
+    "MISMATCH": "규칙이 호환되는 기준값과 결과가 다름",
+    "UNVERIFIED": "필수 입력/출력/출처/규칙 동등성이 부족해 판정 불가"
+  },
+  "sources": [
+    {
+      "id": "astrodatabank-method",
+      "grade": "A",
+      "organization": "Astro-Databank / Astrodienst",
+      "url": "https://www.astro.com/astro-databank/Astro-Databank%3AHandbook_chapter_01",
+      "accessedOn": "2026-12-01",
+      "scope": ["Rodden rating meaning", "birth-time source quality"],
+      "note": "AA는 출생증명서/출생기록을 뜻한다고 안내한다. AA는 데이터 수집 신뢰도이지 절대적 무오류를 보증하지 않는다."
+    },
+    {
+      "id": "astrodatabank-chart-outputs",
+      "grade": "B",
+      "organization": "Astro-Databank / Astrodienst",
+      "url": "https://www.astro.com/astro-databank/",
+      "accessedOn": "2026-12-01",
+      "scope": ["tropical natal Sun/Moon sign and rounded longitude"],
+      "rules": "공개 natal chart의 태양·달 별자리와 도 단위/분 단위 위치를 사용. 본 검증은 별자리 및 1분 반올림 위치 비교만 수행하고 상승궁·하우스·전 행성은 포함하지 않는다.",
+      "independence": "Astro-Databank/Astrodienst의 공개 차트 결과와 프로젝트의 astronomy-engine 계산 결과를 교차 비교. 공개 개인 페이지는 전체 계산 옵션과 ephemeris 호출 설정을 모두 보여주지 않으므로 범위를 별자리 및 반올림 위치로 제한."
+    },
+    {
+      "id": "astrodatabank-aa-definition",
+      "grade": "A",
+      "organization": "Astro-Databank / Astrodienst",
+      "url": "https://www.astro.com/astro-databank/Help%3ARR?lang=s",
+      "accessedOn": "2026-12-01",
+      "scope": ["birth-data source rating"],
+      "note": "AA 등급은 출생증명서 또는 공식 출생기록 기반으로 정의된다. 각 사례는 개별 페이지에도 BC/BR in hand 및 AA를 표시한다."
+    },
+    {
+      "id": "tinkei-ziwei-example",
+      "grade": "C",
+      "organization": "Tinkei",
+      "url": "https://tinkei.ai/en/method",
+      "accessedOn": "2026-12-01",
+      "scope": ["lineage audit only"],
+      "note": "자미두수 계산을 iztro에 위임한다고 공개한다. 완전한 예시 입력/일부 배치는 있으나 실제 출생사례가 아니며 COSMIC FORTUNE과 동일 계보이므로 독립 기준에서 제외."
+    },
+    {
+      "id": "bazi-lab-worked-example",
+      "grade": "C",
+      "organization": "BaZi Lab",
+      "url": "https://www.bazi-lab.com/bazi-chart",
+      "accessedOn": "2026-12-01",
+      "scope": ["method and candidate chart only"],
+      "note": "페이지가 1990-06-15 10:30 Beijing의 차트를 real chart라고 밝히고 네 기둥을 공개한다. 하지만 개인/원 출생기록을 검증할 수 없고, 중국 DST와 진태양시를 합해 -74분 보정한다. 프로젝트는 한국 출생만 받고 진태양시를 쓰지 않으므로 같은 조건 비교가 불가능해 정답 fixture로 승격하지 않음."
+    },
+    {
+      "id": "kasi-calendar",
+      "grade": "A",
+      "organization": "한국천문연구원 (KASI)",
+      "url": "https://astro.kasi.re.kr/kor/life/post/calendarData?search_year=2025",
+      "accessedOn": "2026-12-01",
+      "scope": ["Korean lunar/solar calendar fields and published solar-term minute values only"],
+      "note": "달력/절기 기준 데이터이지 전체 사주 명식의 독립 기준 명반은 아니다. 이전 STEP 6.5의 달력 11건·절기 36건·일진 1건의 제한된 PASS 범위를 유지."
+    }
+  ],
+  "cases": [
+    { "id": "jojo-1990", "engine": "astrology", "sourceId": "astrodatabank-chart-outputs", "grade": "B", "birthRecordGrade": "AA", "input": { "date": "1990-12-20", "localTime": "10:41", "timezone": "America/New_York", "place": "Brattleboro, Vermont" }, "reference": { "sun": "sagittarius 28°30′", "moon": "aquarius 6°23′" }, "project": { "sun": "sagittarius 28°29′46″", "moon": "aquarius 6°23′15″" }, "status": "PASS", "comparisonScope": "Tropical Sun/Moon sign; degree-minute values within 1 arcminute rounding" },
+    { "id": "sean-penn-1960", "engine": "astrology", "sourceId": "astrodatabank-chart-outputs", "grade": "B", "birthRecordGrade": "AA", "input": { "date": "1960-08-17", "localTime": "15:17", "timezone": "America/Los_Angeles", "place": "Burbank, California" }, "reference": { "sun": "leo 24°58′", "moon": "cancer 5°43′" }, "project": { "sun": "leo 24°58′17″", "moon": "cancer 5°42′55″" }, "status": "PASS", "comparisonScope": "Tropical Sun/Moon sign; degree-minute values within 1 arcminute rounding" },
+    { "id": "constantijn-1969", "engine": "astrology", "sourceId": "astrodatabank-chart-outputs", "grade": "B", "birthRecordGrade": "AA", "input": { "date": "1969-10-11", "localTime": "08:20", "timezone": "Europe/Amsterdam", "place": "Utrecht, Netherlands" }, "reference": { "sun": "libra 17°48′", "moon": "libra 16°37′" }, "project": { "sun": "libra 17°48′14″", "moon": "libra 16°37′02″" }, "status": "PASS", "comparisonScope": "Tropical Sun/Moon sign; degree-minute values within 1 arcminute rounding" },
+    { "id": "lindsey-vonn-1984", "engine": "astrology", "sourceId": "astrodatabank-chart-outputs", "grade": "B", "birthRecordGrade": "AA", "input": { "date": "1984-10-18", "localTime": "03:26", "timezone": "America/Chicago", "place": "Saint Paul, Minnesota" }, "reference": { "sun": "libra 25°08′", "moon": "leo 1°00′" }, "project": { "sun": "libra 25°08′12″", "moon": "leo 0°59′33″" }, "status": "PASS", "comparisonScope": "Tropical Sun/Moon sign; degree-minute values within 1 arcminute rounding" },
+    { "id": "barbara-smith-1946", "engine": "astrology", "sourceId": "astrodatabank-chart-outputs", "grade": "B", "birthRecordGrade": "AA", "input": { "date": "1946-11-16", "localTime": "02:13", "timezone": "America/New_York", "place": "Cleveland, Ohio" }, "reference": { "sun": "scorpio 23°20′", "moon": "leo 27°50′" }, "project": { "sun": "scorpio 23°19′49″", "moon": "leo 27°50′17″" }, "status": "PASS", "comparisonScope": "Tropical Sun/Moon sign; degree-minute values within 1 arcminute rounding" }
+  ],
+  "excludedCandidates": [
+    { "engine": "ziwei", "sourceId": "tinkei-ziwei-example", "status": "UNVERIFIED", "reason": "iztro 동일 계보이며 제시된 출생 예시는 실제 기록 출처를 확인할 수 없음." },
+    { "engine": "ziwei", "sourceId": "mingyu-himiao-and-1688", "status": "UNVERIFIED", "reason": "Mingyu/HIMIAO는 iztro 위임을 공개하고 1688 자료도 iztro 비교가 포함되어 같은 계보; 동일 계산 결과는 독립 기준이 아님." },
+    { "engine": "saju", "sourceId": "bazi-lab-worked-example", "status": "UNVERIFIED", "reason": "입력 장소·역사적 DST·진태양시 규칙이 현재 한국 전용 civil-time 엔진과 다르며 원 출생기록 독립 확인 불가." },
+    { "engine": "saju", "sourceId": "kasi-calendar", "status": "UNVERIFIED", "reason": "KASI는 달력/절기 구성요소의 A급 자료이나 개별 출생정보와 전체 네 기둥을 함께 주지 않아 전체 명식 정확성 검증은 불가." }
+  ],
+  "coverage": {
+    "ziwei": { "eligibleIndependentFullChartCases": 0, "status": "UNVERIFIED" },
+    "saju": { "eligibleIndependentFullPillarCases": 0, "componentReferences": { "calendarRows": 11, "solarTermInstants": 36, "dayGanzhiDates": 1 }, "status": "UNVERIFIED" },
+    "astrology": { "eligibleIndependentSunMoonCases": 5, "pass": 5, "mismatch": 0, "status": "PASS_WITHIN_SCOPE", "limitations": ["Astro-Databank result pages do not publish all ephemeris options", "comparison is limited to tropical geocentric Sun/Moon sign and rounded longitude", "no ascendant or house verification"] }
+  },
+  "implementationChanges": { "calculationCodeChanged": false, "newDependencies": false }
+}

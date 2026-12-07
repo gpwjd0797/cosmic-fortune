@@ -1,0 +1,52 @@
+{
+  "testCaseId": "ziwei-afsi-case-1-ms-a",
+  "engine": "ziwei",
+  "sourceName": "American Feng Shui Institute, Zi Wei Dou Shu Case Study 1 (anonymized Ms A)",
+  "sourceUrl": "https://www.amfengshui.com/wp-content/uploads/woocommerce_uploads/2014/07/ZWDS-CS1.pdf#page=35",
+  "sourceVersion": "Copyright 2007; public PDF copy",
+  "retrievedOn": "2026-12-07",
+  "grade": "B",
+  "input": {
+    "solarDate": "1946-05-22",
+    "lunarDate": { "year": 1946, "month": 4, "day": 22, "isLeapMonth": false },
+    "publishedLocalTimeRange": "15:00-17:00",
+    "timeBranch": "申",
+    "gender": "female",
+    "birthplace": null,
+    "timezone": null
+  },
+  "expectedResult": {
+    "lifePalaceBranch": "酉",
+    "fiveElementsBureau": "火六局",
+    "mainStarsByBranch": {
+      "子": ["巨門"],
+      "丑": ["天相"],
+      "寅": ["天同", "天梁"],
+      "卯": ["武曲", "七殺"],
+      "辰": ["太陽"],
+      "巳": [],
+      "午": ["天機"],
+      "未": ["紫微", "破軍"],
+      "申": [],
+      "酉": ["天府"],
+      "戌": ["太陰"],
+      "亥": ["廉貞", "貪狼"]
+    },
+    "transformationsByBranch": [
+      { "type": "huaLu", "star": "天同", "branch": "寅" },
+      { "type": "huaQuan", "star": "天機", "branch": "午" },
+      { "type": "huaKe", "star": "文昌", "branch": "寅" },
+      { "type": "huaJi", "star": "廉貞", "branch": "亥" }
+    ]
+  },
+  "calculationConvention": "AFSI case chart's own convention; the PDF does not fully specify algorithm version, civil timezone, exact minute, or all boundary policies. Project comparison uses iztro default, fixLeap=true, yearDivide=normal, dayDivide=current, with 16:00 as a representative time inside the published Shen double-hour.",
+  "timezone": null,
+  "coordinateSystem": null,
+  "verificationStatus": "partial",
+  "limitations": [
+    "The profile is anonymized and the publication does not provide independently auditable civil birth-record evidence.",
+    "The source gives a two-hour Shen interval, not an exact minute, birthplace, timezone, or complete convention manifest.",
+    "Only source-visible life palace, five-elements bureau, 14 main-star placements, and four transformations are compared; body palace, auxiliary stars, and decade limits are not used to claim a full-chart verification.",
+    "B grade is a candidate source-quality classification, not VERIFIED status."
+  ]
+}
